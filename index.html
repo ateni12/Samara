@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Invitación</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&family=Allura&display=swap');
+.abrir{
+margin:50px 0 60px;
+text-align:center;
+}
+
+
+.abrir::before,
+.abrir::after{
+content:"";
+display:block;
+width:60%;
+height:3px;
+margin:12px auto;
+background:#414141;
+}
+
+
+.abrir h1{
+ font-family: 'Great Vibes', cursive;
+font-size:70px;
+font-weight:400;
+color:#2c2c2c;
+margin:0;
+}
+    body{
+      margin:0;
+      font-family: 'Playfair Display', serif;
+      background:linear-gradient(180deg,#f6f3ee,#f0e6e0);
+      text-align:center;
+      color:#3a3a3a;
+    }
+
+ 
+    .sobre{
+      height: 380px;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      background:#faf9f6;
+    }
+
+    .logo{
+      max-width:220px;
+      margin-bottom:30px;
+    }
+
+    .sello{
+      width:120px;
+      cursor:pointer;
+    }
+
+    .wrapper{
+      max-width:900px;
+      margin:80px auto;
+      background:#f7efe9;
+      box-shadow:0 20px 50px rgba(0,0,0,.15);
+      border-radius:12px;
+      overflow:hidden;
+    }
+
+    .frase{
+      font-family:'Playfair Display', serif;
+      font-style:italic;
+      font-size:30px;
+      margin-bottom:40px;
+      color:#6b4b4b;
+    }
+
+    .bloque-img{
+      position:relative;
+    }
+
+    .bloque-img img{
+      width:100%;
+      display:block;
+    }
+
+
+    .btn-img{
+      position:absolute;
+      left:50%;
+      transform:translateX(-50%);
+      bottom:100px;
+      padding:14px 34px;
+      background:linear-gradient(135deg,#c9a3a3,#b38b8b);
+      color:#fff;
+      border:none;
+      border-radius:30px;
+      font-size:14px;
+      letter-spacing:2px;
+      cursor:pointer;
+      box-shadow:0 10px 25px rgba(0,0,0,.25);
+      transition:all .35s ease;
+      font-family:'Montserrat', sans-serif;
+    }
+
+    .btn-img:hover{
+      transform:translateX(-50%) translateY(-6px) scale(1.03);
+      box-shadow:0 18px 35px rgba(0,0,0,.35);
+      background:linear-gradient(135deg,#d7b2b2,#c39a9a);
+    }
+
+    .btn-img:active{
+      transform:translateX(-50%) translateY(-2px) scale(.98);
+      box-shadow:0 8px 18px rgba(0,0,0,.25);
+    }
+
+
+    .contador{
+      display:flex;
+      justify-content:center;
+      gap:20px;
+      margin:70px 0;
+    }
+
+    .tiempo{
+      background:#ead7cf;
+      padding:20px 22px;
+      border-radius:10px;
+      min-width:90px;
+      box-shadow:0 10px 25px rgba(0,0,0,.15);
+    }
+
+    .tiempo span{
+      display:block;
+      font-size:32px;
+      font-weight:bold;
+    }
+
+    .tiempo small{
+      font-size:13px;
+      letter-spacing:1px;
+      text-transform:uppercase;
+    }
+    .audio-seccion{
+margin:80px auto 40px;
+text-align:center;
+}
+
+
+.audio-texto{
+font-family:'Courier New', Courier, monospace;
+font-size:32px;
+color:#6b4b4b;
+margin-bottom:20px;
+}
+
+
+audio{
+width:100%;
+max-width:420px;
+border-radius:30px;
+}
+@media (max-width: 768px){
+
+  /* TEXTO ABRIR */
+  .abrir{
+    margin:35px 0 45px;
+  }
+
+  .abrir::before,
+  .abrir::after{
+    width:80%;
+    height:2px;
+  }
+
+  .abrir h1{
+    font-size:44px;
+  }
+
+  /* SOBRE */
+  .sobre{
+    height:300px;
+  }
+
+  .logo{
+    max-width:170px;
+  }
+
+  .sello{
+    width:95px;
+  }
+
+  /* CONTENEDOR */
+  .wrapper{
+    margin:40px 15px;
+    border-radius:10px;
+  }
+
+  /* FRASE */
+  .frase{
+    font-size:22px;
+    margin-bottom:30px;
+  }
+
+  /* BOTONES SOBRE IMAGEN */
+  .btn-img{
+    bottom:15px;
+    padding:12px 26px;
+    font-size:12px;
+    letter-spacing:1.5px;
+  }
+
+
+  .contador{
+    gap:7px;
+    margin:30px 0;
+  }
+
+  .tiempo{
+    min-width:70px;
+    padding:14px 12px;
+  }
+
+  .tiempo span{
+    font-size:15px;
+  }
+
+  .tiempo small{
+    font-size:10px;
+  }
+
+  /* AUDIO */
+  .audio-seccion{
+    margin:60px auto 30px;
+  }
+
+  .audio-texto{
+    font-size:24px;
+  }
+
+  audio{
+    max-width:100%;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+
+  <section class="sobre">
+    <img src="logo.png" class="logo" alt="logo">
+    <img src="abrir.png" class="sello" alt="Abrir" onclick="abrirInvitacion()">
+  </section>
+<br>
+ <div class="abrir">
+    <h1>Estás cordialmente invitado</h1>
+ </div>
+  <section class="wrapper" id="inicio">
+
+    <div class="contenido">
+<div class="audio-seccion">
+<p class="audio-texto">Acompáñanos con esta melodía</p>
+<audio controls>
+<source src="luv.mp3" type="audio/mpeg">
+Tu navegador no soporta audio.
+</audio>
+</div>
+
+      <div class="bloque-img">
+        <img src="Samara.png" alt="imagen 1">
+      </div>
+      <div class="bloque-img">
+        <img src="img2.png">
+      </div>
+
+      <div class="bloque-img">
+        <img src="padrino.png" alt="padrino">
+      </div>
+
+      <div class="bloque-img">
+        <img src="imgn.png" alt="final">
+      </div>
+
+
+      <div class="bloque-img">
+        <img src="img1.png" alt="imagen 2">
+      </div>
+
+      <div class="contador">
+        <div class="tiempo"><span id="d"></span><small>Días</small></div>
+        <div class="tiempo"><span id="h"></span><small>Horas</small></div>
+        <div class="tiempo"><span id="m"></span><small>Min</small></div>
+        <div class="tiempo"><span id="s"></span><small>Seg</small></div>
+      </div>
+
+    <div class="bloque-img">
+  <img src="ubi.png" alt="ubicacion">
+  <a 
+    href="https://maps.app.goo.gl/itysEK59px5skEyT8" 
+    class="btn-img" 
+    target="_blank"
+  >
+    Ubicación
+  </a>
+</div>
+
+          <div class="bloque-img">
+        <img src="ub.png" alt="ubicacion">
+        
+      </div>
+
+      <div class="bloque-img">
+        <img src="confi.png" alt="confirmacion">
+        <a 
+    href="https://docs.google.com/forms/d/e/1FAIpQLScLk_fNS2tdEtKqwjcwqdgG6tCzIMEiBhDkB6PXiRNPLMlr3g/viewform?usp=header"
+    class="btn-img" 
+    target="_blank"
+  >
+    Confirmar asistencia
+  </a>
+      </div>
+      <div class="bloque-img">
+        <img src="en.png" alt="confirmacion">
+
+      </div>
+
+    </div>
+  </section>
+
+<script>
+  function abrirInvitacion(){
+    document.getElementById('inicio').scrollIntoView({behavior:'smooth'});
+  }
+
+  const fechaEvento = new Date('2026-01-03T00:00:00').getTime();
+
+  setInterval(()=>{
+    const ahora = new Date().getTime();
+    const d = fechaEvento - ahora;
+
+    document.getElementById('d').innerText = Math.floor(d / (1000*60*60*24));
+    document.getElementById('h').innerText = Math.floor((d % (1000*60*60*24))/(1000*60*60));
+    document.getElementById('m').innerText = Math.floor((d % (1000*60*60))/(1000*60));
+    document.getElementById('s').innerText = Math.floor((d % (1000*60))/1000);
+  },1000);
+</script>
+
+</body>
+</html>
